@@ -1,26 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Music Player App</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <main>
-            <div id="card">
-                <div class="card-headers">
-                    <img class="cover1" src="music-player-master/music-player-master/resources/cover-1.jpg" alt="first-song">
-                    <h4>song name</h4>
-                    <p>artist name</p>
-                    <div class="card-footers">
-                        <img src="music-player-master/music-player-master/resources/Stop_and_play_fill-1.svg" alt="left-play">
-                        <img src="music-player-master/music-player-master/resources/Play_fill.svg" alt="play_pause">
-                        <img src="music-player-master/music-player-master/resources/Stop_and_play_fill_reverse.svg" alt="right-play">
-                    </div>
-                </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="player">
+        <div class="cover-container">
+            <img id="cover" src="music-player-master/music-player-master/resources/cover-1.jpg" alt="Album cover">
+        </div>
+
+        <div class="song-info">
+            <h2 id="song-title">Lost in the City Lights</h2>
+            <p id="artist-name">Cosmo Sheldrake</p>
+        </div>
+
+        <div class="progress-container">
+            <input type="range" id="progress" min="0" max="100" value="0">
+
+            <div class="time">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
             </div>
-        </main>
-        <script src="main.js"></script>
-    </body>
+        </div>
+
+        <div class="controls">
+            <button id="previous" aria-label="Previous song">⏮</button>
+            <button id="play-pause" aria-label="Play">▶</button>
+            <button id="next" aria-label="Next song">⏭</button>
+        </div>
+
+        <audio id="audio"></audio>
+    </main>
+
+    <script src="main.js"></script>
+</body>
 </html>
